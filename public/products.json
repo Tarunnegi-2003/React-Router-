@@ -1,0 +1,163 @@
+ [
+  {
+    "id": 1,
+    "name": "Cotton Shirt",
+    "category": "men",
+    "price": 1999,
+    "discountedPrice": 999,
+    "description": "Soft cotton shirt, breathable and stylish."
+  },
+  {
+    "id": 2,
+    "name": "Denim Jeans",
+    "category": "men",
+    "price": 2499,
+    "discountedPrice": 1499,
+    "description": "Slim fit denim jeans for casual outings."
+  },
+  {
+    "id": 3,
+    "name": "Leather Jacket",
+    "category": "men",
+    "price": 5999,
+    "discountedPrice": 3999,
+    "description": "Premium leather jacket for a rugged look."
+  },
+  {
+    "id": 4,
+    "name": "Sports Shoes",
+    "category": "men",
+    "price": 2999,
+    "discountedPrice": 1799,
+    "description": "Lightweight running shoes with cushioned sole."
+  },
+  {
+    "id": 5,
+    "name": "Formal Trousers",
+    "category": "men",
+    "price": 1999,
+    "discountedPrice": 1299,
+    "description": "Perfect for office wear with a slim fit design."
+  },
+  {
+    "id": 6,
+    "name": "Summer Dress",
+    "category": "women",
+    "price": 2299,
+    "discountedPrice": 1299,
+    "description": "Floral print summer dress, light and breezy."
+  },
+  {
+    "id": 7,
+    "name": "Silk Saree",
+    "category": "women",
+    "price": 4999,
+    "discountedPrice": 2999,
+    "description": "Elegant silk saree with rich embroidery."
+  },
+  {
+    "id": 8,
+    "name": "Handbag",
+    "category": "women",
+    "price": 1999,
+    "discountedPrice": 1299,
+    "description": "Trendy leather handbag with spacious compartments."
+  },
+  {
+    "id": 9,
+    "name": "Heels",
+    "category": "women",
+    "price": 2599,
+    "discountedPrice": 1599,
+    "description": "Comfortable high heels for party wear."
+  },
+  {
+    "id": 10,
+    "name": "Kurti Set",
+    "category": "women",
+    "price": 1899,
+    "discountedPrice": 1099,
+    "description": "Cotton kurti with palazzo, ethnic and stylish."
+  },
+  {
+    "id": 11,
+    "name": "T-Shirt",
+    "category": "kids",
+    "price": 899,
+    "discountedPrice": 499,
+    "description": "Cartoon print cotton t-shirt for kids."
+  },
+  {
+    "id": 12,
+    "name": "Shorts",
+    "category": "kids",
+    "price": 699,
+    "discountedPrice": 399,
+    "description": "Soft cotton shorts, perfect for playtime."
+  },
+  {
+    "id": 13,
+    "name": "Kids Dress",
+    "category": "kids",
+    "price": 1299,
+    "discountedPrice": 799,
+    "description": "Colorful frock for birthday and casual wear."
+  },
+  {
+    "id": 14,
+    "name": "School Bag",
+    "category": "kids",
+    "price": 1599,
+    "discountedPrice": 999,
+    "description": "Lightweight school bag with cartoon prints."
+  },
+  {
+    "id": 15,
+    "name": "Sports Shoes",
+    "category": "kids",
+    "price": 1999,
+    "discountedPrice": 1199,
+    "description": "Comfortable sports shoes with strong grip."
+  },
+  {
+    "id": 16,
+    "name": "Polo T-Shirt",
+    "category": "men",
+    "price": 1499,
+    "discountedPrice": 899,
+    "description": "Casual polo t-shirt for daily wear."
+  },
+  {
+    "id": 17,
+    "name": "Ethnic Kurta",
+    "category": "men",
+    "price": 2299,
+    "discountedPrice": 1399,
+    "description": "Traditional kurta for festive occasions."
+  },
+  {
+    "id": 18,
+    "name": "Jumpsuit",
+    "category": "women",
+    "price": 2499,
+    "discountedPrice": 1499,
+    "description": "Trendy jumpsuit with modern cuts."
+  },
+  {
+    "id": 19,
+    "name": "Leggings",
+    "category": "women",
+    "price": 999,
+    "discountedPrice": 599,
+    "description": "Stretchable leggings for daily comfort."
+  },
+  {
+    "id": 20,
+    "name": "Kids Jacket",
+    "subcategory": "kids",
+    "price": 2199,
+    "discountedPrice": 1299,
+    "description": "Warm winter jacket for kids with hood."
+  }
+]
+  
